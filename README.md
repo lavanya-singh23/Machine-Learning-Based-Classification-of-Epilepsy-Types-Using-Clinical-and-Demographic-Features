@@ -187,7 +187,7 @@ epilepsy-type-classification/
 │
 └── report/
     └── project_report.pdf
-```
+
 
 The dataset itself is not included in this repository. Refer to the original dataset source for access and licensing information.
 
